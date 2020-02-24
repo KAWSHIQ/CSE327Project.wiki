@@ -1,0 +1,30 @@
+Meeting Agenda- 02
+
+Date/Location: 22-February-2020 at 3:00 pm in NSU canteen.
+
+
+Information Updates/Reminders:
+=============================
+
+*	By next week we will be done with our Use-case diagram.
+*	We also have to implement the use cases in descriptive way following the format given by our instructor.
+*	We have to be familiar with Github Wiki.
+
+Decisions Needed:
+================
+
+*	We will have a discussion on coding standards.
+*	We will also have discussion on programming tools which we will use in our project.
+
+General Items:
+=============
+
+*	Trello has been created already. We have to update it time to time.
+*	Already we have created slack channel. We have added our TA. Also, we have to follow chats according to the 
+        channels created as per discussion.
+
+*	We have to maintain github time to time.
+*	Need github wiki pages to document project details.
+
+
+
