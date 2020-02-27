@@ -1,0 +1,26 @@
+Date/Location: 23-February-2020, NSU Study Hall
+Attendees: Ariful (AF), Sudman (SM), Tauhid (TD), Zonaid (Zn)
+Start Time: 3.33 pm
+End Time: 4.45 pm
+
+Decisions
+=========
+* Discuss about the project then made a sketch about the Use Case diagram.
+* Will have to make a Github repository.
+* Upload SRS and other things into github wiki.
+
+Actions
+=======
+* Create a public repository and share it to the other group member.
+* Find out some online tutorial about php and make a sample road-map to make the project successful.
+* Upload meeting agenda.
+* Upload meeting minutes.
+
+
+
+Action	Allocated team member(s)	 deadline
+Action-1	AF,SM            	25/06/2019
+Action-2	TD              	26/06/2019
+Action-3	AF              	27/07/2019
+Action-3	AF              	27/07/2019
+
