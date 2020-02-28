@@ -19,8 +19,12 @@ Actions
 
 
 Action	Allocated team member(s)	 deadline
+
 Action-1	AK,SM            	25/06/2019
+
 Action-2	TD              	26/06/2019
+
 Action-3	AK              	27/07/2019
+
 Action-3	AK              	27/07/2019
 
