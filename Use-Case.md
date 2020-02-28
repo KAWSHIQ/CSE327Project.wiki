@@ -1,7 +1,9 @@
-                                       **USE CASE AND USE CASE DIAGRAM OF **
-                                             **ONLINE JAVA COMPILER**
+                                                  ****USE CASE OF****
+                                             ****ONLINE JAVA COMPILER****
 
 Use case name: Guideline of the online Java compiler software.
+***
+
 
 Actor: User (Student and Teacher), Admin.
 
