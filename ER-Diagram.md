@@ -1,1 +1,1 @@
-https://github.com/KAWSHIQ/CSE327Project/blob/Sudman/Database%20Schema.jpg
+https://github.com/KAWSHIQ/CSE327Project/blob/master/_Entity-Relationship-Diagram.pdf
