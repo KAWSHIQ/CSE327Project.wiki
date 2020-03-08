@@ -1,1 +1,1 @@
-https://github.com/KAWSHIQ/CSE327Project/blob/master/_Entity-Relationship-Diagram.pdf
+![](https://github.com/KAWSHIQ/CSE327Project/blob/Sudman/_Entity%20Relationship%20Diagram.png)
