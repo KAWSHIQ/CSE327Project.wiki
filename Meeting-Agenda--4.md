@@ -15,6 +15,7 @@ Decisions Needed:
 ================
 
 *	We will have a discussion on documentation formats.
+*       We will have discussion over coding parts of project.
 
 General Items:
 =============
