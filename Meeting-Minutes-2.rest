@@ -20,7 +20,7 @@ Actions
 
 Action	     Allocated team member(s)	          deadline
 
-Action-1	 KAWSHIK,SUDMAN            	 25/02/2020
+Action-1	 KAWSHIK, SUDMAN            	 25/02/2020
 
 Action-2	 TOUHID              	         26/02/2020
 
