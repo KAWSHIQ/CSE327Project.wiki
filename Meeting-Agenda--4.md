@@ -1,6 +1,6 @@
 Meeting Agenda- 04
 
-Date/Location: 14-March-2020 at 1:00-1:50 am via video calling from home.
+Date/Location: 13-March-2020 at 1:00-1:50 am via video calling from home.
 
 
 Information Updates/Reminders:
