@@ -1,0 +1,82 @@
+= "SET- A"
+
+== Problem-01
+
+
+  <?xml version="1.0" encoding="UTF-8"?>     
+  <!DOCTYPE html>                              
+  <html> 
+  <body>
+      <?php class Math {   	//decaring math class
+  public $sum;				//creating public type variable sum
+  public $sub;				//creating public type variable sub
+
+  function __construct($sum, $sub) {		//creating constructor function for sum and sub
+    $this->sum = $sum; 						//directing the sum value
+    $this->sub = $sub; 						//directing the sub value
+  }
+  function get_sum() {						//function to get sum values
+    return $this->sum;					//returning the assigned sum value
+  }
+  function get_sub() {						//function to get sum values
+    return $this->sub;				//returning the assigned sum value
+  }
+  }
+
+  $calculate= new Math("kawshiq", "2020");		//assigning values in Math class to calculate
+  echo $calculate->get_sum();				//calling the get_sum function
+ echo "<br>";							//break
+ echo $calculate->get_sub();				//calling the get_sub function
+ ?>
+   </body>
+ </html>
+
+
+
+
+== Problem-02
+
+
+
+ <?php 
+ function primeCheck($number){ 		//decaring primeCheck class with attribute
+     if ($number == 1)		// condition check 
+         return 0; 
+     for ($i = 2; $i <= $number/2; $i++){ 			//loop
+         if ($number % $i == 0) 
+             return 0; 
+         } 
+         return 1; 
+     } 
+ 
+ $number = 3; 
+ $flag = primeCheck($number); 				//checking the value
+ if ($flag == 1) 					//condition check	
+     echo "Prime"; 					//print
+ else
+     echo "Not Prime"				//print
+ ?> 
+
+
+
+== Problem-03
+
+
+
+
+ <?php 
+ function getMax($array) 	//creating constructor function getMax for getting max no from array
+ { 
+ $n = count($array); 
+ $max = $array[0]; 
+ for ($i = 1; $i < $n; $i++) 
+        if ($max < $array[$i])		// using for loop to find the max no from the array 
+            $max = $array[$i]; 
+        return $max;	 
+ } 
+
+
+ $array = array(1, 2, 3, 4, 5,6,7,8,9,10,11,12,13,14,15); 	// initializing the array
+ echo(getMax($array)); 			// getting the max no from the array
+ echo("\n"); 			// showing output of the max number from the array
+ ?> 
