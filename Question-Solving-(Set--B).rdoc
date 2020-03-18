@@ -1,0 +1,83 @@
+= "SET- B"
+
+== Problem-01
+
+
+  <?xml version="1.0" encoding="UTF-8"?>     
+  <!DOCTYPE html>                              
+  <html> 
+  <body>
+      <?php class Math {   	//decaring math class
+  public $sum;				//creating public type variable sum
+  public $sub;				//creating public type variable sub
+
+  function __construct($sum, $sub) {		//creating constructor function for sum and sub
+    $this->sum = $sum; 						//directing the sum value
+    $this->sub = $sub; 						//directing the sub value
+  }
+  function get_sum() {						//function to get sum values
+    return $this->sum;					//returning the assigned sum value
+  }
+  function get_sub() {						//function to get sum values
+    return $this->sub;				//returning the assigned sum value
+  }
+  }
+
+  $calculate= new Math("kawshiq", "2020");		//assigning values in Math class to calculate
+  echo $calculate->get_sum();				//calling the get_sum function
+ echo "<br>";							//break
+ echo $calculate->get_sub();				//calling the get_sub function
+ ?>
+   </body>
+ </html>
+
+
+== Problem-02
+
+
+ <?php 
+ // PHP implementation to find sum of 
+ // first n even numbers 
+
+ // function to find sum of 
+ // first n even numbers
+ function evenSum($n) 
+ {
+        $curr = 2; 
+        $sum = 0; 
+        // sum of first n even numbers 
+        for ($i = 1; $i <= $n; $i++) { 
+                $sum += $curr; 
+                // next even number 
+                $curr += 2; 
+ } 
+         // required sum 
+        return $sum;
+ } 
+ // program to test 
+        $n = 20;
+        echo "Sum of first ".$n." Even numbers is: ".evenSum($n);
+ ?> 
+
+
+
+== Problem-03
+
+
+
+  <?php
+      $num1=20;           //taking numbers
+      $num2=15;
+      $num3=22;
+      if($num1>$num2 && $num1>$num3){        //conditions check
+      	echo $num1;                        //print
+      }
+      else{
+      	if($num2>$num1 && $num2>$num3){            //condition check
+      		echo $num2;                          //print
+      	}
+      	else
+      		echo $num3;                         //print
+      }
+
+ ?>
