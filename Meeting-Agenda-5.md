@@ -3,8 +3,8 @@
 Date/Location: 9-April-2020 at 9:00-11:00 pm via video calling from home.
 
 ## **Information Updates/Reminders:**
-*  By 12/04/20, we will be finshing our frontEnd coding.
-*  We will make sure everything run smoothly
+*  By 11/04/20, we will be finshing our frontEnd coding.
+*  We will make sure everything run smoothly by 13th April.
 *  We will be preparing what are the functionalities that are fundamental to our project.
 ***
 
