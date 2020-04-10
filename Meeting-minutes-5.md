@@ -1,4 +1,4 @@
-Date/Location: 10-04-2020, From Home: Kawshiq (AK), Sudman (SM), Tauhid (TD), Zonaid (Zn) Start Time: 9 pm End Time: 11 pm
+Date/Location: 24-03-2020, From Home: Kawshiq (AK), Sudman (SM), Tauhid (TD), Zonaid (Zn) Start Time: 9 pm End Time: 11 pm
 
 _**# Decisions**_
 * We have completed the frontend coding.
