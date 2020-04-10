@@ -1,6 +1,6 @@
 # **Meeting Agenda- 05**
 
-Date/Location: 24-April-2020 at 9:00-11:00 pm via video calling from home.
+Date/Location: 24-March-2020 at 9:00-11:00 pm via video calling from home.
 
 ## **Information Updates/Reminders:**
 *  By 11/04/20, we will be finshing our frontEnd coding.
