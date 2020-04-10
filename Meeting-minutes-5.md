@@ -8,7 +8,7 @@ _**# Decisions**_
 
 _**## Actions**_
 * Trello has been created already. We hare updating it time to time.
-* Already we have created slack channel also updating it.
+* Already we are updating slack channel consistently.
 * We have to maintain github time to time and also doing it.
 * Need github wiki pages to document project details.
 *   github Wiki page is updating time to time.
