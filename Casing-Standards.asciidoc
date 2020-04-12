@@ -1,0 +1,29 @@
+There are many types of casing standards. Mostly we see these types of case standards for casing. They are,
+
+### 1. PascalCasing: This is for class names, file names, namespace names, ALL method names, and public member names.
+### 2. camelCase: This is used for member names that are not publicly accessible.
+### 3. UPPER_CASE: We can also think of this as upper snake case. This is only used for constants.
+### 4. Snake case: Snake case is the way of writing words/phrases, where each word is separated by an underscore character. It is often used for variable names. For example $hello_hi is in snake case. Sometimes it is written as snake_case.
+
+For our project we are using snake_case casing. 
+Example:
+
+ //checking is the mail already in used or not
+    	 $email_check = mysqli_query($conn,"select email from students where email='$email' ");
+
+
+    //count number of rows
+
+    	$num_rows =mysqli_num_rows($email_check);
+
+    	if($num_rows > 0){
+    		array_push($error_array, "email already in used <br>") ;
+    	}
+
+
+    }else{
+    	array_push($error_array, "invalid email <br>") ;
+    }
+
+
+The given example shows how we are using snake_case.
