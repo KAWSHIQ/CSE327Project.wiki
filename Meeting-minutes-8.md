@@ -5,6 +5,7 @@ _**# # Decisions**_
 * Full Emphasis on backend.
 * We have discussed what needs to improve and what needs to be discarded in the front end.
 * All features on Backend might not be completed in time so we have to discard some features.
+* Codes need to be uploaded in git after completion, uploading will start from 14th April.
 
 _**## Actions**_
 
