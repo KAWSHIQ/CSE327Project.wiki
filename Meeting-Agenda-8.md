@@ -6,6 +6,7 @@ _**# Information Updates/Reminders**_
 * As 60% of backend is done and working, We have to finish our remaining backend code by 16th April, that leaves a short window for troubleshooting .
 * We are one man short so some part of the project have to be sacrificed ..
 * Whatever we put up needs to work properly and whatever doesnt work properly we have to come to a decision whether to keep that part or discard it.
+* We need decisions as when to upload completed codes in git.
 
 _**##  Decisions Needed:**_
 
