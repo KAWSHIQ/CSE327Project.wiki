@@ -9,7 +9,7 @@ Date/Location: 7-04-2020, From Home: Kawshiq (AK), Sudman (SM), Tauhid (TD), Zon
 
 **## Actions**
 
-* Trello has been created already. We hare updating it time to time.
+* Trello is being updated time to time.
 * Already we are updating slack channel consistently.
 * We have to maintain github time to time and also doing it.
 * Need github wiki pages to document project details.
